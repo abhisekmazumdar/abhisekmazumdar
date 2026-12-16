@@ -1,10 +1,11 @@
 ## Hi, I'm Abhisek 👋
 
-I build AI features in the open: RAG search, agents and LLM tooling, mostly on Drupal. Product Engineer at [Dropsolid AI](https://dropsolid.ai).
+I build AI features in the open: RAG search, agents and LLM tooling, mostly on Drupal. Product Engineer at [Dropsolid AI](https://dropsolid.ai), and since November 2026 also working with [FreelyGive](https://freelygive.io), some of it on AI-based migrations.
 
 **Now**
 - Release manager for the [Drupal AI module](https://www.drupal.org/project/ai), 25+ releases tagged
 - [AI Answers](https://www.drupal.org/project/ai_answers): RAG search that answers only from cited sources
+- [ai_pageindex](https://www.drupal.org/project/ai_pageindex): vectorless search for Drupal AI. An LLM reasons over a tree index of the document instead of embeddings.
 
 **Here on GitHub**
 - [somu-kit](https://github.com/abhisekmazumdar/somu-kit): my Claude Code skills, layered for core, Drupal and Drupal contrib work
